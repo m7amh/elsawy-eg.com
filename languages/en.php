@@ -1,0 +1,25 @@
+<?php
+return [
+    'site_name' => 'Al Sawy Waterproofing & Thermal Insulation',
+    'tagline' => 'Enterprise Grade Insulation & Thermal Protection Systems',
+    'home' => 'Home',
+    'about' => 'About Us',
+    'services' => 'Services',
+    'projects' => 'Projects',
+    'gallery' => 'Gallery',
+    'contact' => 'Contact Us',
+    'free_inspection' => 'Get Free Inspection',
+    'hero_tag' => 'Enterprise Insulation Systems',
+    'hero_title_1' => 'Advanced Solutions in',
+    'hero_title_2' => 'Waterproofing & Thermal',
+    'hero_subtitle' => 'Protect your investments with industry-grade thermal insulation & liquid waterproofing membranes under Eng. Sameh Al Sawy leadership.',
+    'guarantee' => 'Waterproof Guarantee',
+    'heat_reduction' => 'Heat Reduction',
+    'experience_years' => 'Years Experience',
+    'completed_projects' => 'Projects Completed',
+    'engineering_excellence' => 'Engineering Excellence',
+    'core_services' => 'Our Core Specializations',
+    'learn_more' => 'Details & Read More',
+    'whatsapp_us' => 'WhatsApp Us',
+    'switch_lang' => 'عربي'
+];
