@@ -1,0 +1,13 @@
+User-agent: *
+
+Disallow: /admin/
+Disallow: /config/
+Disallow: /core/
+Disallow: /vendor/
+Disallow: /storage/
+Disallow: /logs/
+Disallow: /.git/
+
+Allow: /storage/uploads/
+
+Sitemap: https://elsaawy.com/sitemap.xml

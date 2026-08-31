@@ -1,0 +1,28 @@
+{
+  "name": "Al Sawy Waterproofing - شركة الصاوي للعزل",
+  "short_name": "Al Sawy",
+  "description": "Premium Waterproofing & Thermal Insulation Solutions in Egypt - حلول العزل المائي والحراري المتميزة في مصر",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d4af37",
+  "orientation": "portrait-primary",
+  "lang": "ar",
+  "dir": "rtl",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/assets/images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "construction", "home_improvement"]
+}
